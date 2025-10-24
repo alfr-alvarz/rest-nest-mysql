@@ -96,3 +96,5 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+# rest-nest-mysql
+Puerto 3307, mediante XAMPP. Administrado con HeidiSQL.
